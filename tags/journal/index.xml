@@ -1,48 +1,14 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Journal on Dhiraj Balakrishnan</title>
-    <link>https://dhirajbalakrishnan.dev/tags/journal/</link>
-    <description>Recent content in Journal on Dhiraj Balakrishnan</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>© 2026 - Dhiraj </copyright>
-    <lastBuildDate>Sat, 09 May 2026 22:00:59 +0530</lastBuildDate>
-    <atom:link href="https://dhirajbalakrishnan.dev/tags/journal/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Journal #05</title>
-      <link>https://dhirajbalakrishnan.dev/posts/journal_05/</link>
-      <pubDate>Sat, 09 May 2026 22:00:59 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/journal_05/</guid>
-      <description>&lt;h3 id=&#34;-leetcode-problem-of-the-week&#34;&gt;🔧 LeetCode Problem of the Week&lt;/h3&gt;&#xA;&lt;p&gt;This week, we are diving into a classic bit-manipulation and dynamic programming pattern. Here is the question:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Journal #04</title>
-      <link>https://dhirajbalakrishnan.dev/posts/journal_04/</link>
-      <pubDate>Sun, 03 May 2026 00:49:02 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/journal_04/</guid>
-      <description>&lt;h3 id=&#34;-leetcode-problem-of-the-week&#34;&gt;🔧 LeetCode Problem of the Week&lt;/h3&gt;&#xA;&lt;p&gt;This week, we are diving into a classic linked list problem. Here is the question:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Journal #03</title>
-      <link>https://dhirajbalakrishnan.dev/posts/journal_03/</link>
-      <pubDate>Sat, 24 Jan 2026 13:30:00 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/journal_03/</guid>
-      <description>&lt;h3 id=&#34;-leetcode-problem-of-the-week&#34;&gt;🔧 LeetCode Problem of the Week&lt;/h3&gt;&#xA;&lt;p&gt;This week, we&amp;rsquo;re diving into a LeetCode question that looks simple on the surface but is actually a perfect proxy for understanding how we handle memory constraints. Here’s the question:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Journal #02</title>
-      <link>https://dhirajbalakrishnan.dev/posts/journal_02/</link>
-      <pubDate>Sun, 01 Jun 2025 12:15:21 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/journal_02/</guid>
-      <description>&lt;h3 id=&#34;-leetcode-problem-of-the-week&#34;&gt;🔧 LeetCode Problem of the Week&lt;/h3&gt;&#xA;&lt;p&gt;This week, we&amp;rsquo;re diving into a LeetCode question that, while simple, really gets you thinking about different approaches. We&amp;rsquo;ll break down a few ways to solve it and then land on the most optimized one. Here’s the question:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Journal #01</title>
-      <link>https://dhirajbalakrishnan.dev/posts/journal_01/</link>
-      <pubDate>Sun, 18 May 2025 11:54:31 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/journal_01/</guid>
-      <description>&lt;h3 id=&#34;-leetcode-problem-of-the-week&#34;&gt;🔧 LeetCode Problem of the Week&lt;/h3&gt;&#xA;&lt;p&gt;This week&amp;rsquo;s LeetCode problem is pretty straightforward, but it hits on a really fundamental idea in DSA.&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Journal on Dhiraj Balakrishnan</title><link>https://dhirajbalakrishnan.dev/tags/journal/</link><description>Recent content in Journal on Dhiraj Balakrishnan</description><generator>Hugo</generator><language>en-us</language><copyright>© 2026 Dhiraj Balakrishnan</copyright><lastBuildDate>Mon, 27 Jul 2026 21:00:00 +0530</lastBuildDate><atom:link href="https://dhirajbalakrishnan.dev/tags/journal/index.xml" rel="self" type="application/rss+xml"/><item><title>Journal #06</title><link>https://dhirajbalakrishnan.dev/posts/journal_06/</link><pubDate>Mon, 27 Jul 2026 21:00:00 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_06/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week, we are diving into a classic bit-manipulation and dynamic programming pattern. Here is the question:&lt;/p>
+&lt;blockquote>
+&lt;p>Given an integer n, count the number of 1&amp;rsquo;s in the binary representation of every number in the range [0, n]. Return an array output where output[i] is the number of 1&amp;rsquo;s in the binary representation of i.&lt;/p></description></item><item><title>Journal #05</title><link>https://dhirajbalakrishnan.dev/posts/journal_05/</link><pubDate>Sat, 09 May 2026 22:00:59 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_05/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week, we are diving into a classic bit-manipulation and dynamic programming pattern. Here is the question:&lt;/p>
+&lt;blockquote>
+&lt;p>Given an integer n, count the number of 1&amp;rsquo;s in the binary representation of every number in the range [0, n]. Return an array output where output[i] is the number of 1&amp;rsquo;s in the binary representation of i.&lt;/p></description></item><item><title>Journal #04</title><link>https://dhirajbalakrishnan.dev/posts/journal_04/</link><pubDate>Sun, 03 May 2026 00:49:02 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_04/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week, we are diving into a classic linked list problem. Here is the question:&lt;/p>
+&lt;blockquote>
+&lt;p>Given the beginning of a linked list head, return true if there is a cycle in the linked list. Otherwise, return false.&lt;/p></description></item><item><title>Journal #03</title><link>https://dhirajbalakrishnan.dev/posts/journal_03/</link><pubDate>Sat, 24 Jan 2026 13:30:00 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_03/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week, we&amp;rsquo;re diving into a LeetCode question that looks simple on the surface but is actually a perfect proxy for understanding how we handle memory constraints. Here’s the question:&lt;/p></description></item><item><title>Journal #02</title><link>https://dhirajbalakrishnan.dev/posts/journal_02/</link><pubDate>Sun, 01 Jun 2025 12:15:21 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_02/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week, we&amp;rsquo;re diving into a LeetCode question that, while simple, really gets you thinking about different approaches. We&amp;rsquo;ll break down a few ways to solve it and then land on the most optimized one. Here’s the question:&lt;/p></description></item><item><title>Journal #01</title><link>https://dhirajbalakrishnan.dev/posts/journal_01/</link><pubDate>Sun, 18 May 2025 11:54:31 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_01/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week&amp;rsquo;s LeetCode problem is pretty straightforward, but it hits on a really fundamental idea in DSA.&lt;/p>
+&lt;p>You can find the problem right here: &lt;a href="https://leetcode.com/problems/contains-duplicate/" target="_blank" rel="noopener">Contains Duplicate&lt;/a>&lt;/p></description></item></channel></rss>

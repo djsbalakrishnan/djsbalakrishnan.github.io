@@ -1,139 +1,39 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Dhiraj Balakrishnan</title>
-    <link>https://dhirajbalakrishnan.dev/</link>
-    <description>Recent content on Dhiraj Balakrishnan</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <copyright>© 2026 - Dhiraj </copyright>
-    <lastBuildDate>Mon, 11 May 2026 00:00:00 +0530</lastBuildDate>
-    <atom:link href="https://dhirajbalakrishnan.dev/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Courses</title>
-      <link>https://dhirajbalakrishnan.dev/courses/</link>
-      <pubDate>Mon, 11 May 2026 00:00:00 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/courses/</guid>
-      <description>&lt;style&gt;&#xA;.courses-intro { margin-bottom: 32px; }&#xA;&#xA;.courses-schedule {&#xA;  display: flex;&#xA;  gap: 20px;&#xA;  flex-wrap: wrap;&#xA;  margin-bottom: 36px;&#xA;  padding: 16px 20px;&#xA;  background: #fafafa;&#xA;  border-left: 3px solid #a00;&#xA;  border-radius: 0 6px 6px 0;&#xA;  font-size: 0.875rem;&#xA;  color: #555;&#xA;}&#xA;&#xA;.courses-grid {&#xA;  display: grid;&#xA;  grid-template-columns: 1fr 1fr;&#xA;  gap: 24px;&#xA;  margin-top: 8px;&#xA;}&#xA;&#xA;.course-card {&#xA;  border: 1px solid #e8e8e8;&#xA;  border-radius: 10px;&#xA;  padding: 24px;&#xA;  background: #fff;&#xA;  box-shadow: 0 2px 10px rgba(0,0,0,0.06);&#xA;  display: flex;&#xA;  flex-direction: column;&#xA;  transition: box-shadow 0.2s ease;&#xA;}&#xA;&#xA;.course-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.11); }&#xA;&#xA;.course-badge {&#xA;  display: inline-block;&#xA;  background: #f9f2f4;&#xA;  color: #a00;&#xA;  border: 1px solid #e8c8c8;&#xA;  border-radius: 4px;&#xA;  padding: 2px 8px;&#xA;  font-size: 0.7rem;&#xA;  font-weight: 600;&#xA;  letter-spacing: 0.5px;&#xA;  text-transform: uppercase;&#xA;  margin-bottom: 10px;&#xA;}&#xA;&#xA;.course-card h3 {&#xA;  margin: 0 0 8px 0 !important;&#xA;  font-size: 1.2rem !important;&#xA;  color: #222 !important;&#xA;  border-bottom: none !important;&#xA;  padding-bottom: 0 !important;&#xA;}&#xA;&#xA;.course-desc {&#xA;  color: #666;&#xA;  font-size: 0.875rem;&#xA;  line-height: 1.55;&#xA;  margin-bottom: 18px !important;&#xA;  border-bottom: 1px solid #f0f0f0;&#xA;  padding-bottom: 16px;&#xA;}&#xA;&#xA;.curriculum-label {&#xA;  font-size: 0.68rem;&#xA;  font-weight: 700;&#xA;  text-transform: uppercase;&#xA;  letter-spacing: 1px;&#xA;  color: #999;&#xA;  margin-bottom: 8px;&#xA;}&#xA;&#xA;.curriculum-list {&#xA;  list-style: none !important;&#xA;  padding: 0 !important;&#xA;  margin: 0 0 auto 0 !important;&#xA;  flex-grow: 1;&#xA;}&#xA;&#xA;.curriculum-list li {&#xA;  display: flex !important;&#xA;  align-items: flex-start;&#xA;  gap: 8px;&#xA;  padding: 5px 0 !important;&#xA;  font-size: 0.845rem;&#xA;  color: #444;&#xA;  border-bottom: 1px solid #f5f5f5;&#xA;  margin-bottom: 0 !important;&#xA;  line-height: 1.45;&#xA;}&#xA;&#xA;.curriculum-list li::before {&#xA;  content: &#34;→&#34;;&#xA;  color: #a00;&#xA;  font-size: 0.72rem;&#xA;  margin-top: 3px;&#xA;  flex-shrink: 0;&#xA;}&#xA;&#xA;.curriculum-list li:last-child { border-bottom: none; }&#xA;&#xA;.course-card-footer {&#xA;  display: flex;&#xA;  justify-content: space-between;&#xA;  align-items: center;&#xA;  margin-top: 20px;&#xA;  padding-top: 14px;&#xA;  border-top: 1px solid #f0f0f0;&#xA;}&#xA;&#xA;.course-duration { font-size: 0.82rem; color: #888; }&#xA;.course-duration strong { color: #555; display: block; font-size: 0.85rem; }&#xA;&#xA;.course-fee { text-align: right; }&#xA;.fee-amount { font-size: 1.1rem; font-weight: 600; color: #a00; display: block; }&#xA;.fee-label { font-size: 0.7rem; color: #999; display: block; }&#xA;&#xA;.courses-cta {&#xA;  margin-top: 40px;&#xA;  padding-top: 24px;&#xA;  border-top: 1px solid #f0f0f0;&#xA;  text-align: center;&#xA;  font-size: 0.95rem;&#xA;  color: #555;&#xA;}&#xA;&#xA;.courses-cta a { color: #a00; }&#xA;&#xA;@media (max-width: 640px) {&#xA;  .courses-grid { grid-template-columns: 1fr; gap: 18px; }&#xA;  .course-card { padding: 20px; }&#xA;  .courses-schedule { flex-direction: column; gap: 8px; }&#xA;}&#xA;&lt;/style&gt;&#xA;&lt;div class=&#34;courses-intro&#34;&gt;&#xA;  &lt;p&gt;Live, cohort-based weekend classes designed around the curriculum I wish I had when I started. Small batches, real problems, and enough depth to prepare you for product company interviews and real-world engineering roles.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Journal #05</title>
-      <link>https://dhirajbalakrishnan.dev/posts/journal_05/</link>
-      <pubDate>Sat, 09 May 2026 22:00:59 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/journal_05/</guid>
-      <description>&lt;h3 id=&#34;-leetcode-problem-of-the-week&#34;&gt;🔧 LeetCode Problem of the Week&lt;/h3&gt;&#xA;&lt;p&gt;This week, we are diving into a classic bit-manipulation and dynamic programming pattern. Here is the question:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Journal #04</title>
-      <link>https://dhirajbalakrishnan.dev/posts/journal_04/</link>
-      <pubDate>Sun, 03 May 2026 00:49:02 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/journal_04/</guid>
-      <description>&lt;h3 id=&#34;-leetcode-problem-of-the-week&#34;&gt;🔧 LeetCode Problem of the Week&lt;/h3&gt;&#xA;&lt;p&gt;This week, we are diving into a classic linked list problem. Here is the question:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Tools</title>
-      <link>https://dhirajbalakrishnan.dev/tools/</link>
-      <pubDate>Fri, 01 May 2026 00:00:00 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/tools/</guid>
-      <description>&lt;p&gt;A collection of small tools I&amp;rsquo;ve built for my own use. Nothing fancy — each one scratches a specific itch. They&amp;rsquo;re all free to use.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Why I am interested in blockchain as a Data Engineer</title>
-      <link>https://dhirajbalakrishnan.dev/posts/why_i_am_interested_in_blockchain_as_a_de/</link>
-      <pubDate>Wed, 28 Jan 2026 16:37:14 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/why_i_am_interested_in_blockchain_as_a_de/</guid>
-      <description>&lt;p&gt;As a Data Engineer, my interest in Web3 isn&amp;rsquo;t about market hype or speculation. It&amp;rsquo;s about the unique engineering challenges the ecosystem presents.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Journal #03</title>
-      <link>https://dhirajbalakrishnan.dev/posts/journal_03/</link>
-      <pubDate>Sat, 24 Jan 2026 13:30:00 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/journal_03/</guid>
-      <description>&lt;h3 id=&#34;-leetcode-problem-of-the-week&#34;&gt;🔧 LeetCode Problem of the Week&lt;/h3&gt;&#xA;&lt;p&gt;This week, we&amp;rsquo;re diving into a LeetCode question that looks simple on the surface but is actually a perfect proxy for understanding how we handle memory constraints. Here’s the question:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Analysing GFS</title>
-      <link>https://dhirajbalakrishnan.dev/posts/analysing-gfs/</link>
-      <pubDate>Sun, 11 Jan 2026 00:00:00 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/analysing-gfs/</guid>
-      <description>&lt;p&gt;Distributed systems aren&amp;rsquo;t learned by memorizing definitions. They are learned by studying the trade-offs made by the giants.&lt;/p&gt;&#xA;&lt;p&gt;The &lt;strong&gt;Google File System (GFS)&lt;/strong&gt; paper (2003) is the grandfather of modern Big Data (HDFS, S3, &lt;strong&gt;Colossus&lt;/strong&gt;). But let&amp;rsquo;s be honest—reading a 15-page academic paper is dry.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Building a private data center for 10k: Why I Ditched the Raspberry Pi</title>
-      <link>https://dhirajbalakrishnan.dev/posts/building_a_private_data_center_for_10k/</link>
-      <pubDate>Sun, 21 Dec 2025 18:39:10 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/building_a_private_data_center_for_10k/</guid>
-      <description>&lt;p&gt;In my previous posts, I’ve talked about how perfection is overrated and the importance of just getting things done. Recently, that philosophy was put to the test when I decided it was time to take control of my data and build a dedicated &amp;ldquo;Digital Headquarters.&amp;rdquo;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Journal #02</title>
-      <link>https://dhirajbalakrishnan.dev/posts/journal_02/</link>
-      <pubDate>Sun, 01 Jun 2025 12:15:21 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/journal_02/</guid>
-      <description>&lt;h3 id=&#34;-leetcode-problem-of-the-week&#34;&gt;🔧 LeetCode Problem of the Week&lt;/h3&gt;&#xA;&lt;p&gt;This week, we&amp;rsquo;re diving into a LeetCode question that, while simple, really gets you thinking about different approaches. We&amp;rsquo;ll break down a few ways to solve it and then land on the most optimized one. Here’s the question:&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Journal #01</title>
-      <link>https://dhirajbalakrishnan.dev/posts/journal_01/</link>
-      <pubDate>Sun, 18 May 2025 11:54:31 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/journal_01/</guid>
-      <description>&lt;h3 id=&#34;-leetcode-problem-of-the-week&#34;&gt;🔧 LeetCode Problem of the Week&lt;/h3&gt;&#xA;&lt;p&gt;This week&amp;rsquo;s LeetCode problem is pretty straightforward, but it hits on a really fundamental idea in DSA.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Newsletter</title>
-      <link>https://dhirajbalakrishnan.dev/newsletter/</link>
-      <pubDate>Thu, 08 May 2025 09:00:00 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/newsletter/</guid>
-      <description>&lt;h4 id=&#34;hey-there&#34;&gt;Hey, there!&lt;/h4&gt;&#xA;&lt;p&gt;Alright, so here&amp;rsquo;s the deal with the newsletter – you&amp;rsquo;re probably wondering what&amp;rsquo;s actually going to land in your inbox each week, right? Think of it as your go-to buddy for all things beginner software engineering.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>How We Cooked Up a Podcast in 4 Hours for Less Than the Cost of a Pizza</title>
-      <link>https://dhirajbalakrishnan.dev/posts/how-we-cooked-up-a-podcast/</link>
-      <pubDate>Sun, 16 Jul 2023 11:29:21 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/how-we-cooked-up-a-podcast/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;Starting a podcast with a friend doesn&amp;rsquo;t have to be as complicated as a five-course meal. With a dash of creativity, a sprinkle of laughter, and the right ingredients, you can whip up your own brand in no time.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>My Desk Setup</title>
-      <link>https://dhirajbalakrishnan.dev/setup/</link>
-      <pubDate>Sun, 14 Aug 2022 10:42:16 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/setup/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;images/DeskSetup.jpg&#34; alt=&#34;Desk Setup&#34;&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;what-is-on-my-desk&#34;&gt;What is on my Desk?&lt;/h3&gt;&#xA;&lt;p&gt;I have always been a sucker for good desk setups, and I have wanted one ever since I saw &lt;a href=&#34;https://www.youtube.com/watch?v=Ij9njxJUyUQ&#34; target=&#34;_blank&#34;&gt;MKBHD&#39;s youtube video&lt;/a&gt;. While my desk setup is not glamourous, it is functional, and I am happy with its current state. So, here we go!&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Organizing a Hackathon During Covid Pandemic</title>
-      <link>https://dhirajbalakrishnan.dev/posts/organizing-a-hackathon-during-covid-pandemic/</link>
-      <pubDate>Sat, 29 Aug 2020 22:22:10 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/organizing-a-hackathon-during-covid-pandemic/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;You just fight to live another day.&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;Just after completing my term as an Innovation Committee Lead for ITDP Hyderabad, I got an opportunity to work with the DELL TIDE Hackathon team. It was sheer coincidence that I met the right person at the right place, at the right time, with the right response. Little did I know back then that it would have such a profound impact on my work life. In this blog post, I will be journaling about my experience conducting my first Hackathon for Dell India and Malaysia in association with Dell TIDE Team. Let’s get started.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ipl Analytics</title>
-      <link>https://dhirajbalakrishnan.dev/projects/ipl-analytics/</link>
-      <pubDate>Fri, 10 Jul 2020 22:22:34 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/projects/ipl-analytics/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;images/IPL.jpg&#34; alt=&#34;Dharamshala&#34;&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;overview&#34;&gt;Overview&lt;/h3&gt;&#xA;&lt;p&gt;We’ve all been engulfed by the uncertainty that is COVID-19. It doesn’t seem to be going anywhere anytime soon. Of all the stuff that has come to an indefinite standstill, sporting action, especially cricket is something that we are missing the most.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>5 Leadership Lessons From My Personal Experience</title>
-      <link>https://dhirajbalakrishnan.dev/posts/5-leadership-lessons-from-my-personal-experience/</link>
-      <pubDate>Fri, 19 Jun 2020 22:21:47 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/5-leadership-lessons-from-my-personal-experience/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;It is not the genius at the top giving directions that makes people great. It is great people that make the guy at the top look like a genius.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Perfection Is Overrated</title>
-      <link>https://dhirajbalakrishnan.dev/posts/perfection-is-overrated/</link>
-      <pubDate>Mon, 15 Jun 2020 22:21:23 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/posts/perfection-is-overrated/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;Practice makes Perfect&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://dhirajbalakrishnan.dev/images/Perfection.jpg&#34; alt=&#34;Perfection&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;I have a confession to make, I have been writing and re-writing this post for over two months now. During this interim, the blog’s title has changed thrice and the blog content has changed so much that the initial draft is nowhere close to this post. Having said this, you might be wondering why, and I don’t blame you for it. After all, this has been a real pain point for me and at one point I thought this is impossible for me to accomplish. Trust me, by the end of this post you will get to know why it took so long for me in the first place, but, if you are in the same boat as I was, I hope this will give you a reason to break out of this vicious infinite loop.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Impossible List</title>
-      <link>https://dhirajbalakrishnan.dev/impossible-list/</link>
-      <pubDate>Sat, 06 Jun 2020 22:20:05 +0530</pubDate>
-      <guid>https://dhirajbalakrishnan.dev/impossible-list/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;We all die. The goal isn’t to live forever, the goal is to create something that will.&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;p&gt;&lt;img src=&#34;images/ImpossibleList.jpg&#34; alt=&#34;Impossible List&#34;&gt;&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Dhiraj Balakrishnan</title><link>https://dhirajbalakrishnan.dev/</link><description>Recent content on Dhiraj Balakrishnan</description><generator>Hugo</generator><language>en-us</language><copyright>© 2026 Dhiraj Balakrishnan</copyright><lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0530</lastBuildDate><atom:link href="https://dhirajbalakrishnan.dev/index.xml" rel="self" type="application/rss+xml"/><item><title>Mudivurai</title><link>https://dhirajbalakrishnan.dev/mudivurai/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/mudivurai/</guid><description>&lt;p>&lt;em>Mudivurai&lt;/em> (முடிவுரை) is Tamil for a closing note, which is roughly what a colophon is: the bit at
+the back of a book that tells you how the thing was made.&lt;/p></description></item><item><title>Now</title><link>https://dhirajbalakrishnan.dev/now/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/now/</guid><description>&lt;p>This is a &lt;a href="https://nownownow.com/about" target="_blank" rel="noopener">now page&lt;/a>, which means it tells you what has my attention at
+this point in my life rather than listing everything I have ever done. If the date at the top looks
+old, the page is stale, and you should safely assume that I got distracted.&lt;/p></description></item><item><title>Journal #06</title><link>https://dhirajbalakrishnan.dev/posts/journal_06/</link><pubDate>Mon, 27 Jul 2026 21:00:00 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_06/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week, we are diving into a classic bit-manipulation and dynamic programming pattern. Here is the question:&lt;/p>
+&lt;blockquote>
+&lt;p>Given an integer n, count the number of 1&amp;rsquo;s in the binary representation of every number in the range [0, n]. Return an array output where output[i] is the number of 1&amp;rsquo;s in the binary representation of i.&lt;/p></description></item><item><title>Journal #05</title><link>https://dhirajbalakrishnan.dev/posts/journal_05/</link><pubDate>Sat, 09 May 2026 22:00:59 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_05/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week, we are diving into a classic bit-manipulation and dynamic programming pattern. Here is the question:&lt;/p>
+&lt;blockquote>
+&lt;p>Given an integer n, count the number of 1&amp;rsquo;s in the binary representation of every number in the range [0, n]. Return an array output where output[i] is the number of 1&amp;rsquo;s in the binary representation of i.&lt;/p></description></item><item><title>Journal #04</title><link>https://dhirajbalakrishnan.dev/posts/journal_04/</link><pubDate>Sun, 03 May 2026 00:49:02 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_04/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week, we are diving into a classic linked list problem. Here is the question:&lt;/p>
+&lt;blockquote>
+&lt;p>Given the beginning of a linked list head, return true if there is a cycle in the linked list. Otherwise, return false.&lt;/p></description></item><item><title>Built</title><link>https://dhirajbalakrishnan.dev/built/</link><pubDate>Fri, 01 May 2026 00:00:00 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/built/</guid><description>&lt;p>Each of these scratches one specific itch, and more often than not the itch turned up while I was
+teaching something. None of it is a product. The status on each one is honest, so if something is
+parked, it says parked.&lt;/p></description></item><item><title>Why I am interested in blockchain as a Data Engineer</title><link>https://dhirajbalakrishnan.dev/posts/why_i_am_interested_in_blockchain_as_a_de/</link><pubDate>Wed, 28 Jan 2026 16:37:14 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/why_i_am_interested_in_blockchain_as_a_de/</guid><description>&lt;p>As a Data Engineer, my interest in Web3 isn&amp;rsquo;t about market hype or speculation. It&amp;rsquo;s about the unique engineering challenges the ecosystem presents.&lt;/p>
+&lt;h3 id="unrestricted-access-to-15tb-of-data">Unrestricted Access to 15TB of Data&lt;/h3>
+&lt;p>In most industries, high-value data is siloed behind paywalls or corporate servers. Getting access to real-time, high-fidelity datasets for personal projects is usually a nightmare.&lt;/p></description></item><item><title>Journal #03</title><link>https://dhirajbalakrishnan.dev/posts/journal_03/</link><pubDate>Sat, 24 Jan 2026 13:30:00 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_03/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week, we&amp;rsquo;re diving into a LeetCode question that looks simple on the surface but is actually a perfect proxy for understanding how we handle memory constraints. Here’s the question:&lt;/p></description></item><item><title>Analysing GFS</title><link>https://dhirajbalakrishnan.dev/posts/analysing-gfs/</link><pubDate>Sun, 11 Jan 2026 00:00:00 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/analysing-gfs/</guid><description>&lt;p>Distributed systems aren&amp;rsquo;t learned by memorizing definitions. They are learned by studying the trade-offs made by the giants.&lt;/p>
+&lt;p>The &lt;strong>Google File System (GFS)&lt;/strong> paper (2003) is the grandfather of modern Big Data (HDFS, S3, &lt;strong>Colossus&lt;/strong>). But let&amp;rsquo;s be honest—reading a 15-page academic paper is dry.&lt;/p></description></item><item><title>Building a private data center for 10k: Why I Ditched the Raspberry Pi</title><link>https://dhirajbalakrishnan.dev/posts/building_a_private_data_center_for_10k/</link><pubDate>Sun, 21 Dec 2025 18:39:10 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/building_a_private_data_center_for_10k/</guid><description>&lt;p>In my previous posts, I’ve talked about how perfection is overrated and the importance of just getting things done. Recently, that philosophy was put to the test when I decided it was time to take control of my data and build a dedicated &amp;ldquo;Digital Headquarters.&amp;rdquo;&lt;/p></description></item><item><title>Journal #02</title><link>https://dhirajbalakrishnan.dev/posts/journal_02/</link><pubDate>Sun, 01 Jun 2025 12:15:21 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_02/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week, we&amp;rsquo;re diving into a LeetCode question that, while simple, really gets you thinking about different approaches. We&amp;rsquo;ll break down a few ways to solve it and then land on the most optimized one. Here’s the question:&lt;/p></description></item><item><title>Journal #01</title><link>https://dhirajbalakrishnan.dev/posts/journal_01/</link><pubDate>Sun, 18 May 2025 11:54:31 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/journal_01/</guid><description>&lt;h3 id="-leetcode-problem-of-the-week">🔧 LeetCode Problem of the Week&lt;/h3>
+&lt;p>This week&amp;rsquo;s LeetCode problem is pretty straightforward, but it hits on a really fundamental idea in DSA.&lt;/p>
+&lt;p>You can find the problem right here: &lt;a href="https://leetcode.com/problems/contains-duplicate/" target="_blank" rel="noopener">Contains Duplicate&lt;/a>&lt;/p></description></item><item><title>Newsletter</title><link>https://dhirajbalakrishnan.dev/newsletter/</link><pubDate>Thu, 08 May 2025 09:00:00 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/newsletter/</guid><description>&lt;h4 id="hey-there">Hey, there!&lt;/h4>
+&lt;p>Alright, so here&amp;rsquo;s the deal with the newsletter – you&amp;rsquo;re probably wondering what&amp;rsquo;s actually going to land in your inbox each week, right? Think of it as your go-to buddy for all things beginner software engineering.&lt;/p></description></item><item><title>How We Cooked Up a Podcast in 4 Hours for Less Than the Cost of a Pizza</title><link>https://dhirajbalakrishnan.dev/posts/how-we-cooked-up-a-podcast/</link><pubDate>Sun, 16 Jul 2023 11:29:21 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/how-we-cooked-up-a-podcast/</guid><description>&lt;blockquote>
+&lt;p>Starting a podcast with a friend doesn&amp;rsquo;t have to be as complicated as a five-course meal. With a dash of creativity, a sprinkle of laughter, and the right ingredients, you can whip up your own brand in no time.&lt;/p></description></item><item><title>Setup</title><link>https://dhirajbalakrishnan.dev/setup/</link><pubDate>Sun, 14 Aug 2022 10:42:16 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/setup/</guid><description>&lt;p>Two halves to this page. There is the desk I actually sit at, and then there is the box that keeps
+working when I am not sitting at it.&lt;/p>
+&lt;h2 id="the-rack">The rack&lt;/h2>
+&lt;p>&lt;img src="https://dhirajbalakrishnan.dev/images/HeroShot.jpg" alt="The ThinkCentre, running silently in the corner">&lt;/p></description></item><item><title>Organizing a Hackathon During Covid Pandemic</title><link>https://dhirajbalakrishnan.dev/posts/organizing-a-hackathon-during-covid-pandemic/</link><pubDate>Sat, 29 Aug 2020 22:22:10 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/organizing-a-hackathon-during-covid-pandemic/</guid><description>&lt;blockquote>
+&lt;p>You just fight to live another day.&lt;/p>&lt;/blockquote>
+&lt;p>Just after completing my term as an Innovation Committee Lead for ITDP Hyderabad, I got an opportunity to work with the DELL TIDE Hackathon team. It was sheer coincidence that I met the right person at the right place, at the right time, with the right response. Little did I know back then that it would have such a profound impact on my work life. In this blog post, I will be journaling about my experience conducting my first Hackathon for Dell India and Malaysia in association with Dell TIDE Team. Let’s get started.&lt;/p></description></item><item><title>Ipl Analytics</title><link>https://dhirajbalakrishnan.dev/projects/ipl-analytics/</link><pubDate>Fri, 10 Jul 2020 22:22:34 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/projects/ipl-analytics/</guid><description>&lt;p>&lt;img src="images/IPL.jpg" alt="Dharamshala">&lt;/p>
+&lt;h3 id="overview">Overview&lt;/h3>
+&lt;p>We’ve all been engulfed by the uncertainty that is COVID-19. It doesn’t seem to be going anywhere anytime soon. Of all the stuff that has come to an indefinite standstill, sporting action, especially cricket is something that we are missing the most.&lt;/p></description></item><item><title>5 Leadership Lessons From My Personal Experience</title><link>https://dhirajbalakrishnan.dev/posts/5-leadership-lessons-from-my-personal-experience/</link><pubDate>Fri, 19 Jun 2020 22:21:47 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/5-leadership-lessons-from-my-personal-experience/</guid><description>&lt;blockquote>
+&lt;p>It is not the genius at the top giving directions that makes people great. It is great people that make the guy at the top look like a genius.&lt;/p>&lt;/blockquote>
+&lt;p>&lt;img src="images/LeadershipExperience.jpg" alt="The Team">&lt;/p></description></item><item><title>Perfection Is Overrated</title><link>https://dhirajbalakrishnan.dev/posts/perfection-is-overrated/</link><pubDate>Mon, 15 Jun 2020 22:21:23 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/posts/perfection-is-overrated/</guid><description>&lt;blockquote>
+&lt;p>Practice makes Perfect&lt;/p>&lt;/blockquote>
+&lt;p>&lt;img src="https://dhirajbalakrishnan.dev/images/Perfection.jpg" alt="Perfection">&lt;/p>
+&lt;p>I have a confession to make, I have been writing and re-writing this post for over two months now. During this interim, the blog’s title has changed thrice and the blog content has changed so much that the initial draft is nowhere close to this post. Having said this, you might be wondering why, and I don’t blame you for it. After all, this has been a real pain point for me and at one point I thought this is impossible for me to accomplish. Trust me, by the end of this post you will get to know why it took so long for me in the first place, but, if you are in the same boat as I was, I hope this will give you a reason to break out of this vicious infinite loop.&lt;/p></description></item><item><title>Impossible List</title><link>https://dhirajbalakrishnan.dev/impossible-list/</link><pubDate>Sat, 06 Jun 2020 22:20:05 +0530</pubDate><guid>https://dhirajbalakrishnan.dev/impossible-list/</guid><description>&lt;p>A bucket list is a list of things you would quite like to happen to you. An impossible list is a
+list of things you intend to go and do, where finishing one earns you a harder version of the same
+thing. Cycling 100 km became cycling 100 km without a long break. Thirty days of meditation became
+sixty.&lt;/p></description></item></channel></rss>
